@@ -1,10 +1,10 @@
 # Hi, I'm Abdihakim 👋
 
-I'm a student software developer based in London, building practical projects across backend systems, Python, React, and automation.
+I'm a student software developer based in London, focused on backend systems, Python, React, and practical software projects.
 
-Recently, I've been working on **OrderFlow**, a multi-tenant backend API built with Go, MongoDB, Firebase Auth, RBAC, and Stripe payment workflows. I also completed research on **LLVM compiler optimisations for energy-efficient code** using Raspberry Pi 5 hardware.
+Currently building **OrderFlow**, a multi-tenant backend API in Go, and improving my project documentation, portfolio, and problem-solving skills.
 
-I like projects that make me think about architecture, trade-offs, performance, and how to explain technical decisions clearly.
+I like working on projects that involve architecture, trade-offs, and clear technical thinking.
 
 ---
 
